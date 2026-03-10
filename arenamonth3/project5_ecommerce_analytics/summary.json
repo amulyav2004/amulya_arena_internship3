@@ -1,0 +1,15 @@
+{
+  "project": "E-commerce Analytics",
+  "total_customers": 2000,
+  "total_orders": 8000,
+  "total_revenue_INR": 23270920,
+  "avg_order_value_INR": 2909,
+  "avg_customer_rating": 3.96,
+  "return_rate_pct": 14.2,
+  "churn_rate_pct": 51.1,
+  "avg_delivery_days": 7.6,
+  "top_category": "Fashion",
+  "top_city": "Delhi",
+  "churn_model_accuracy_pct": 100.0,
+  "avg_clv_INR": 8847912
+}

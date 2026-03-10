@@ -1,0 +1,11 @@
+{
+  "project": "Sports Analytics",
+  "total_players": 200,
+  "total_matches": 500,
+  "top_batsman_avg": 64.01,
+  "highest_team_wins": "Chennai Super Kings",
+  "most_wins": 81,
+  "avg_match_score": 173.9,
+  "ml_accuracy_pct": 100.0,
+  "top_fantasy_player": "Player_117"
+}

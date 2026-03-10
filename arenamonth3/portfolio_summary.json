@@ -1,0 +1,72 @@
+{
+  "project1_sales_analysis": {
+    "project": "Business Sales Analysis",
+    "total_revenue_INR": 210720716,
+    "total_profit_INR": 56953632,
+    "total_orders": 5000,
+    "avg_order_value_INR": 42144.14,
+    "top_category": "Electronics",
+    "top_region": "West",
+    "total_customers": 500,
+    "profit_margin_pct": 27.03,
+    "yoy_growth_pct": 0.57
+  },
+  "project2_healthcare_analysis": {
+    "project": "Healthcare Data Analysis",
+    "total_patients": 3000,
+    "avg_treatment_cost_INR": 94194,
+    "avg_satisfaction": 3.97,
+    "overall_readmission_rate_pct": 65.77,
+    "avg_length_of_stay_days": 10.4,
+    "top_dept_by_cost": "Oncology",
+    "best_satisfaction_dept": "Oncology",
+    "ml_accuracy_pct": 97.33
+  },
+  "project3_sports_analytics": {
+    "project": "Sports Analytics",
+    "total_players": 200,
+    "total_matches": 500,
+    "top_batsman_avg": 64.01,
+    "highest_team_wins": "Chennai Super Kings",
+    "most_wins": 81,
+    "avg_match_score": 173.9,
+    "ml_accuracy_pct": 100.0,
+    "top_fantasy_player": "Player_117"
+  },
+  "project4_financial_analysis": {
+    "project": "Financial Market Analysis",
+    "stocks_analyzed": 7,
+    "trading_days": 522,
+    "best_performer": "BAJAJ",
+    "best_return_pct": 397.36,
+    "worst_performer": "INFOSYS",
+    "worst_return_pct": 9.95,
+    "optimal_sharpe_ratio": 3.069,
+    "optimal_portfolio_return_pct": 43.46,
+    "optimal_portfolio_volatility_pct": 14.16,
+    "annual_returns": {
+      "RELIANCE": 94.83,
+      "TCS": 95.4,
+      "HDFC": 69.57,
+      "INFOSYS": 9.95,
+      "WIPRO": 70.39,
+      "BAJAJ": 397.36,
+      "ITC": 16.81
+    }
+  },
+  "project5_ecommerce_analytics": {
+    "project": "E-commerce Analytics",
+    "total_customers": 2000,
+    "total_orders": 8000,
+    "total_revenue_INR": 23270920,
+    "avg_order_value_INR": 2909,
+    "avg_customer_rating": 3.96,
+    "return_rate_pct": 14.2,
+    "churn_rate_pct": 51.1,
+    "avg_delivery_days": 7.6,
+    "top_category": "Fashion",
+    "top_city": "Delhi",
+    "churn_model_accuracy_pct": 100.0,
+    "avg_clv_INR": 8847912
+  }
+}

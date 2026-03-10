@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analysis Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent: #38bdf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --success: #22c55e;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 4rem 2rem;
+            text-align: center;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid #334155;
+        }
+
+        header h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3.5rem;
+            margin: 0;
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 1rem auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 1.5rem;
+            padding: 2.5rem;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 1rem;
+        }
+
+        .project-header h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2rem;
+            margin: 0;
+            color: var(--accent);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-item {
+            background: #0f172a;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+
+        .stat-value {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .stat-label {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-top: 0.5rem;
+        }
+
+        .viz-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .viz-item {
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid #334155;
+            background: #0f172a;
+        }
+
+        .viz-item img {
+            width: 100%;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .viz-item:hover img {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .container { padding: 1rem; }
+            .project-card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Data Analysis Portfolio</h1>
+    <p>A professional showcase of 5+ end-to-end data analysis projects utilizing Python, Pandas, Matplotlib, Seaborn, and Machine Learning.</p>
+</header>
+
+<div class="container">
+    <div class="project-grid">
+
+        <div class="project-card">
+            <div class="project-header">
+                <h2>Business Sales Analysis</h2>
+            </div>
+            
+            <div class="stats-grid">
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 21.07 Cr</span>
+                    <span class="stat-label">Total Revenue Inr</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 5.70 Cr</span>
+                    <span class="stat-label">Total Profit Inr</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">5000</span>
+                    <span class="stat-label">Total Orders</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 42144.14</span>
+                    <span class="stat-label">Avg Order Value Inr</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Electronics</span>
+                    <span class="stat-label">Top Category</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">West</span>
+                    <span class="stat-label">Top Region</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">500</span>
+                    <span class="stat-label">Total Customers</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">27.03</span>
+                    <span class="stat-label">Profit Margin Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">0.57</span>
+                    <span class="stat-label">Yoy Growth Pct</span>
+                </div>
+
+            </div>
+            
+            <div class="viz-gallery">
+
+                <div class="viz-item">
+                    <img src="../project1_sales_analysis/visualizations/01_monthly_revenue_trend.png" alt="01_monthly_revenue_trend.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project1_sales_analysis/visualizations/02_category_performance.png" alt="02_category_performance.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project1_sales_analysis/visualizations/03_rfm_customer_segmentation.png" alt="03_rfm_customer_segmentation.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project1_sales_analysis/visualizations/04_regional_heatmap.png" alt="04_regional_heatmap.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project1_sales_analysis/visualizations/05_sales_patterns.png" alt="05_sales_patterns.png" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h2>Healthcare Data Analysis</h2>
+            </div>
+            
+            <div class="stats-grid">
+
+                <div class="stat-item">
+                    <span class="stat-value">3000</span>
+                    <span class="stat-label">Total Patients</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 94194</span>
+                    <span class="stat-label">Avg Treatment Cost Inr</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">3.97</span>
+                    <span class="stat-label">Avg Satisfaction</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">65.77</span>
+                    <span class="stat-label">Overall Readmission Rate Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">10.4</span>
+                    <span class="stat-label">Avg Length Of Stay Days</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Oncology</span>
+                    <span class="stat-label">Top Dept By Cost</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Oncology</span>
+                    <span class="stat-label">Best Satisfaction Dept</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">97.33</span>
+                    <span class="stat-label">Ml Accuracy Pct</span>
+                </div>
+
+            </div>
+            
+            <div class="viz-gallery">
+
+                <div class="viz-item">
+                    <img src="../project2_healthcare_analysis/visualizations/06_patient_demographics.png" alt="06_patient_demographics.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project2_healthcare_analysis/visualizations/07_satisfaction_heatmap.png" alt="07_satisfaction_heatmap.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project2_healthcare_analysis/visualizations/08_readmission_analysis.png" alt="08_readmission_analysis.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project2_healthcare_analysis/visualizations/09_admission_patterns.png" alt="09_admission_patterns.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project2_healthcare_analysis/visualizations/10_ml_readmission_prediction.png" alt="10_ml_readmission_prediction.png" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h2>Sports Analytics</h2>
+            </div>
+            
+            <div class="stats-grid">
+
+                <div class="stat-item">
+                    <span class="stat-value">200</span>
+                    <span class="stat-label">Total Players</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">500</span>
+                    <span class="stat-label">Total Matches</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">64.01</span>
+                    <span class="stat-label">Top Batsman Avg</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Chennai Super Kings</span>
+                    <span class="stat-label">Highest Team Wins</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">81</span>
+                    <span class="stat-label">Most Wins</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">173.9</span>
+                    <span class="stat-label">Avg Match Score</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">100.0</span>
+                    <span class="stat-label">Ml Accuracy Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Player_117</span>
+                    <span class="stat-label">Top Fantasy Player</span>
+                </div>
+
+            </div>
+            
+            <div class="viz-gallery">
+
+                <div class="viz-item">
+                    <img src="../project3_sports_analytics/visualizations/11_batting_performance.png" alt="11_batting_performance.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project3_sports_analytics/visualizations/12_team_performance.png" alt="12_team_performance.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project3_sports_analytics/visualizations/13_role_heatmap.png" alt="13_role_heatmap.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project3_sports_analytics/visualizations/14_score_analysis.png" alt="14_score_analysis.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project3_sports_analytics/visualizations/15_predictive_sports.png" alt="15_predictive_sports.png" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h2>Financial Market Analysis</h2>
+            </div>
+            
+            <div class="stats-grid">
+
+                <div class="stat-item">
+                    <span class="stat-value">7</span>
+                    <span class="stat-label">Stocks Analyzed</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">522</span>
+                    <span class="stat-label">Trading Days</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">BAJAJ</span>
+                    <span class="stat-label">Best Performer</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">397.36</span>
+                    <span class="stat-label">Best Return Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">INFOSYS</span>
+                    <span class="stat-label">Worst Performer</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">9.95</span>
+                    <span class="stat-label">Worst Return Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">3.069</span>
+                    <span class="stat-label">Optimal Sharpe Ratio</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">43.46</span>
+                    <span class="stat-label">Optimal Portfolio Return Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">14.16</span>
+                    <span class="stat-label">Optimal Portfolio Volatility Pct</span>
+                </div>
+
+            </div>
+            
+            <div class="viz-gallery">
+
+                <div class="viz-item">
+                    <img src="../project4_financial_analysis/visualizations/16_stock_price_trends.png" alt="16_stock_price_trends.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project4_financial_analysis/visualizations/17_risk_correlation.png" alt="17_risk_correlation.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project4_financial_analysis/visualizations/18_return_distributions.png" alt="18_return_distributions.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project4_financial_analysis/visualizations/19_portfolio_optimization.png" alt="19_portfolio_optimization.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project4_financial_analysis/visualizations/20_cumulative_drawdown.png" alt="20_cumulative_drawdown.png" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h2>E-commerce Analytics</h2>
+            </div>
+            
+            <div class="stats-grid">
+
+                <div class="stat-item">
+                    <span class="stat-value">2000</span>
+                    <span class="stat-label">Total Customers</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">8000</span>
+                    <span class="stat-label">Total Orders</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 2.33 Cr</span>
+                    <span class="stat-label">Total Revenue Inr</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 2909</span>
+                    <span class="stat-label">Avg Order Value Inr</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">3.96</span>
+                    <span class="stat-label">Avg Customer Rating</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">14.2</span>
+                    <span class="stat-label">Return Rate Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">51.1</span>
+                    <span class="stat-label">Churn Rate Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">7.6</span>
+                    <span class="stat-label">Avg Delivery Days</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Fashion</span>
+                    <span class="stat-label">Top Category</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Delhi</span>
+                    <span class="stat-label">Top City</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">100.0</span>
+                    <span class="stat-label">Churn Model Accuracy Pct</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-value">Rs 8847.9K</span>
+                    <span class="stat-label">Avg Clv Inr</span>
+                </div>
+
+            </div>
+            
+            <div class="viz-gallery">
+
+                <div class="viz-item">
+                    <img src="../project5_ecommerce_analytics/visualizations/21_customer_segmentation.png" alt="21_customer_segmentation.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project5_ecommerce_analytics/visualizations/22_purchase_patterns.png" alt="22_purchase_patterns.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project5_ecommerce_analytics/visualizations/23_geo_delivery_analysis.png" alt="23_geo_delivery_analysis.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project5_ecommerce_analytics/visualizations/24_rating_analysis.png" alt="24_rating_analysis.png" loading="lazy">
+                </div>
+
+                <div class="viz-item">
+                    <img src="../project5_ecommerce_analytics/visualizations/25_churn_clv_analysis.png" alt="25_churn_clv_analysis.png" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Data Analysis Portfolio. Built with Python & Love.</p>
+</footer>
+
+</body>
+</html>

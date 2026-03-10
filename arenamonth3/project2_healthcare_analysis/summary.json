@@ -1,0 +1,11 @@
+{
+  "project": "Healthcare Data Analysis",
+  "total_patients": 3000,
+  "avg_treatment_cost_INR": 94194,
+  "avg_satisfaction": 3.97,
+  "overall_readmission_rate_pct": 65.77,
+  "avg_length_of_stay_days": 10.4,
+  "top_dept_by_cost": "Oncology",
+  "best_satisfaction_dept": "Oncology",
+  "ml_accuracy_pct": 97.33
+}

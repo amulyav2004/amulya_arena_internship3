@@ -1,0 +1,501 @@
+MatchID,Season,Team1,Team2,Venue,Team1Score,Team2Score,Toss,Pitch,Winner,RunDiff
+0,2022,Sunrisers,Royal Challengers,Chinnaswamy,227,186,bat,Bowling,Sunrisers,41
+1,2024,Chennai Super Kings,Royal Challengers,Eden Gardens,162,227,bat,Neutral,Royal Challengers,65
+2,2023,Royal Challengers,Chennai Super Kings,Eden Gardens,223,203,field,Bowling,Royal Challengers,20
+3,2022,Sunrisers,Kolkata Knight Riders,Eden Gardens,132,192,field,Neutral,Kolkata Knight Riders,60
+4,2023,Delhi Capitals,Royal Challengers,Chinnaswamy,186,168,bat,Bowling,Delhi Capitals,18
+5,2024,Kolkata Knight Riders,Rajasthan Royals,Narendra Modi Stadium,212,136,bat,Batting,Kolkata Knight Riders,76
+6,2020,Chennai Super Kings,Delhi Capitals,Chepauk,138,209,bat,Batting,Delhi Capitals,71
+7,2022,Rajasthan Royals,Punjab Kings,Feroz Shah Kotla,165,146,field,Bowling,Rajasthan Royals,19
+8,2021,Chennai Super Kings,Chennai Super Kings,Eden Gardens,153,186,field,Bowling,Chennai Super Kings,33
+9,2021,Delhi Capitals,Delhi Capitals,Chinnaswamy,121,169,bat,Batting,Delhi Capitals,48
+10,2021,Mumbai Indians,Mumbai Indians,Wankhede,195,162,bat,Neutral,Mumbai Indians,33
+11,2022,Chennai Super Kings,Mumbai Indians,Narendra Modi Stadium,214,165,field,Bowling,Chennai Super Kings,49
+12,2021,Mumbai Indians,Rajasthan Royals,Chepauk,195,179,field,Batting,Mumbai Indians,16
+13,2022,Royal Challengers,Mumbai Indians,Eden Gardens,129,146,field,Bowling,Mumbai Indians,17
+14,2023,Rajasthan Royals,Punjab Kings,Wankhede,213,165,bat,Batting,Rajasthan Royals,48
+15,2022,Mumbai Indians,Rajasthan Royals,Narendra Modi Stadium,186,131,bat,Batting,Mumbai Indians,55
+16,2023,Mumbai Indians,Kolkata Knight Riders,Chinnaswamy,200,168,field,Neutral,Mumbai Indians,32
+17,2020,Rajasthan Royals,Sunrisers,Chinnaswamy,176,214,field,Neutral,Sunrisers,38
+18,2021,Royal Challengers,Chennai Super Kings,Chepauk,182,194,bat,Neutral,Chennai Super Kings,12
+19,2022,Sunrisers,Kolkata Knight Riders,Narendra Modi Stadium,163,145,bat,Neutral,Sunrisers,18
+20,2022,Mumbai Indians,Rajasthan Royals,Eden Gardens,153,171,field,Bowling,Rajasthan Royals,18
+21,2020,Mumbai Indians,Mumbai Indians,Eden Gardens,132,123,field,Bowling,Mumbai Indians,9
+22,2022,Mumbai Indians,Delhi Capitals,Narendra Modi Stadium,207,154,bat,Neutral,Mumbai Indians,53
+23,2020,Delhi Capitals,Delhi Capitals,Chinnaswamy,222,182,field,Neutral,Delhi Capitals,40
+24,2023,Mumbai Indians,Chennai Super Kings,Wankhede,126,170,bat,Bowling,Chennai Super Kings,44
+25,2020,Chennai Super Kings,Chennai Super Kings,Wankhede,196,193,field,Batting,Chennai Super Kings,3
+26,2020,Royal Challengers,Sunrisers,Eden Gardens,181,202,bat,Neutral,Sunrisers,21
+27,2021,Mumbai Indians,Punjab Kings,Wankhede,145,184,bat,Neutral,Punjab Kings,39
+28,2022,Royal Challengers,Sunrisers,Chepauk,126,151,field,Batting,Sunrisers,25
+29,2023,Mumbai Indians,Punjab Kings,Narendra Modi Stadium,136,125,bat,Neutral,Mumbai Indians,11
+30,2023,Chennai Super Kings,Punjab Kings,Wankhede,146,185,field,Batting,Punjab Kings,39
+31,2020,Punjab Kings,Royal Challengers,Narendra Modi Stadium,144,124,bat,Neutral,Punjab Kings,20
+32,2021,Royal Challengers,Chennai Super Kings,Narendra Modi Stadium,144,172,bat,Batting,Chennai Super Kings,28
+33,2022,Kolkata Knight Riders,Delhi Capitals,Chepauk,198,225,bat,Batting,Delhi Capitals,27
+34,2020,Rajasthan Royals,Rajasthan Royals,Chepauk,166,211,field,Neutral,Rajasthan Royals,45
+35,2024,Kolkata Knight Riders,Chennai Super Kings,Narendra Modi Stadium,137,185,field,Batting,Chennai Super Kings,48
+36,2020,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,214,198,bat,Batting,Mumbai Indians,16
+37,2024,Kolkata Knight Riders,Rajasthan Royals,Feroz Shah Kotla,145,125,bat,Bowling,Kolkata Knight Riders,20
+38,2023,Chennai Super Kings,Chennai Super Kings,Feroz Shah Kotla,171,147,bat,Neutral,Chennai Super Kings,24
+39,2022,Chennai Super Kings,Rajasthan Royals,Wankhede,129,151,bat,Neutral,Rajasthan Royals,22
+40,2024,Chennai Super Kings,Punjab Kings,Feroz Shah Kotla,161,185,field,Neutral,Punjab Kings,24
+41,2021,Mumbai Indians,Sunrisers,Chepauk,123,152,field,Batting,Sunrisers,29
+42,2022,Delhi Capitals,Sunrisers,Eden Gardens,224,130,field,Batting,Delhi Capitals,94
+43,2021,Delhi Capitals,Kolkata Knight Riders,Feroz Shah Kotla,199,129,field,Neutral,Delhi Capitals,70
+44,2022,Sunrisers,Royal Challengers,Eden Gardens,163,185,field,Batting,Royal Challengers,22
+45,2024,Punjab Kings,Rajasthan Royals,Narendra Modi Stadium,154,217,field,Neutral,Rajasthan Royals,63
+46,2024,Delhi Capitals,Rajasthan Royals,Feroz Shah Kotla,210,130,field,Neutral,Delhi Capitals,80
+47,2023,Sunrisers,Delhi Capitals,Eden Gardens,133,163,field,Neutral,Delhi Capitals,30
+48,2020,Royal Challengers,Mumbai Indians,Narendra Modi Stadium,188,180,bat,Batting,Royal Challengers,8
+49,2024,Chennai Super Kings,Mumbai Indians,Wankhede,177,131,bat,Neutral,Chennai Super Kings,46
+50,2024,Delhi Capitals,Royal Challengers,Chepauk,121,162,bat,Bowling,Royal Challengers,41
+51,2022,Punjab Kings,Chennai Super Kings,Chinnaswamy,166,201,bat,Neutral,Chennai Super Kings,35
+52,2021,Rajasthan Royals,Delhi Capitals,Chinnaswamy,228,222,bat,Batting,Rajasthan Royals,6
+53,2022,Delhi Capitals,Sunrisers,Chinnaswamy,206,209,field,Neutral,Sunrisers,3
+54,2024,Punjab Kings,Punjab Kings,Wankhede,221,209,field,Bowling,Punjab Kings,12
+55,2023,Punjab Kings,Sunrisers,Chinnaswamy,223,209,field,Bowling,Punjab Kings,14
+56,2021,Kolkata Knight Riders,Delhi Capitals,Chinnaswamy,126,173,field,Neutral,Delhi Capitals,47
+57,2020,Rajasthan Royals,Sunrisers,Wankhede,168,142,bat,Batting,Rajasthan Royals,26
+58,2021,Royal Challengers,Royal Challengers,Eden Gardens,189,199,field,Batting,Royal Challengers,10
+59,2022,Chennai Super Kings,Delhi Capitals,Narendra Modi Stadium,130,157,field,Batting,Delhi Capitals,27
+60,2022,Rajasthan Royals,Delhi Capitals,Narendra Modi Stadium,125,181,field,Neutral,Delhi Capitals,56
+61,2024,Rajasthan Royals,Chennai Super Kings,Chepauk,143,140,bat,Batting,Rajasthan Royals,3
+62,2023,Rajasthan Royals,Sunrisers,Wankhede,136,191,field,Batting,Sunrisers,55
+63,2020,Kolkata Knight Riders,Royal Challengers,Wankhede,164,178,field,Batting,Royal Challengers,14
+64,2021,Mumbai Indians,Rajasthan Royals,Narendra Modi Stadium,229,122,bat,Bowling,Mumbai Indians,107
+65,2021,Kolkata Knight Riders,Kolkata Knight Riders,Chepauk,207,154,bat,Neutral,Kolkata Knight Riders,53
+66,2023,Sunrisers,Delhi Capitals,Feroz Shah Kotla,183,209,bat,Batting,Delhi Capitals,26
+67,2023,Sunrisers,Delhi Capitals,Wankhede,127,205,bat,Bowling,Delhi Capitals,78
+68,2024,Chennai Super Kings,Punjab Kings,Chepauk,187,131,field,Batting,Chennai Super Kings,56
+69,2022,Sunrisers,Chennai Super Kings,Feroz Shah Kotla,122,143,field,Bowling,Chennai Super Kings,21
+70,2021,Kolkata Knight Riders,Rajasthan Royals,Wankhede,228,163,field,Bowling,Kolkata Knight Riders,65
+71,2023,Kolkata Knight Riders,Kolkata Knight Riders,Narendra Modi Stadium,164,169,bat,Bowling,Kolkata Knight Riders,5
+72,2020,Rajasthan Royals,Delhi Capitals,Chinnaswamy,173,143,bat,Bowling,Rajasthan Royals,30
+73,2020,Mumbai Indians,Punjab Kings,Wankhede,214,196,field,Batting,Mumbai Indians,18
+74,2020,Delhi Capitals,Royal Challengers,Eden Gardens,141,140,field,Batting,Delhi Capitals,1
+75,2021,Chennai Super Kings,Rajasthan Royals,Eden Gardens,132,206,field,Neutral,Rajasthan Royals,74
+76,2021,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,150,223,field,Neutral,Rajasthan Royals,73
+77,2021,Sunrisers,Punjab Kings,Chinnaswamy,193,195,field,Batting,Punjab Kings,2
+78,2020,Punjab Kings,Delhi Capitals,Narendra Modi Stadium,211,198,bat,Neutral,Punjab Kings,13
+79,2021,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,133,154,field,Bowling,Kolkata Knight Riders,21
+80,2024,Delhi Capitals,Delhi Capitals,Feroz Shah Kotla,131,227,bat,Bowling,Delhi Capitals,96
+81,2022,Chennai Super Kings,Punjab Kings,Wankhede,226,219,field,Neutral,Chennai Super Kings,7
+82,2021,Punjab Kings,Sunrisers,Chinnaswamy,168,132,bat,Neutral,Punjab Kings,36
+83,2020,Rajasthan Royals,Royal Challengers,Narendra Modi Stadium,140,167,field,Neutral,Royal Challengers,27
+84,2022,Mumbai Indians,Chennai Super Kings,Chepauk,221,149,field,Bowling,Mumbai Indians,72
+85,2022,Punjab Kings,Rajasthan Royals,Chinnaswamy,155,214,field,Neutral,Rajasthan Royals,59
+86,2022,Chennai Super Kings,Sunrisers,Chepauk,124,216,bat,Bowling,Sunrisers,92
+87,2022,Royal Challengers,Chennai Super Kings,Narendra Modi Stadium,195,151,field,Bowling,Royal Challengers,44
+88,2024,Punjab Kings,Kolkata Knight Riders,Wankhede,201,203,bat,Bowling,Kolkata Knight Riders,2
+89,2020,Royal Challengers,Delhi Capitals,Eden Gardens,128,194,bat,Batting,Delhi Capitals,66
+90,2022,Delhi Capitals,Delhi Capitals,Feroz Shah Kotla,140,139,field,Batting,Delhi Capitals,1
+91,2023,Mumbai Indians,Delhi Capitals,Narendra Modi Stadium,125,188,bat,Bowling,Delhi Capitals,63
+92,2023,Delhi Capitals,Delhi Capitals,Feroz Shah Kotla,213,212,field,Neutral,Delhi Capitals,1
+93,2024,Punjab Kings,Sunrisers,Feroz Shah Kotla,176,215,bat,Bowling,Sunrisers,39
+94,2021,Delhi Capitals,Punjab Kings,Wankhede,216,146,bat,Batting,Delhi Capitals,70
+95,2022,Punjab Kings,Royal Challengers,Wankhede,140,228,bat,Neutral,Royal Challengers,88
+96,2024,Rajasthan Royals,Royal Challengers,Feroz Shah Kotla,220,125,field,Batting,Rajasthan Royals,95
+97,2024,Punjab Kings,Mumbai Indians,Feroz Shah Kotla,139,210,bat,Neutral,Mumbai Indians,71
+98,2020,Delhi Capitals,Royal Challengers,Feroz Shah Kotla,227,155,field,Neutral,Delhi Capitals,72
+99,2021,Mumbai Indians,Rajasthan Royals,Feroz Shah Kotla,207,187,bat,Neutral,Mumbai Indians,20
+100,2021,Chennai Super Kings,Chennai Super Kings,Eden Gardens,140,211,field,Neutral,Chennai Super Kings,71
+101,2023,Sunrisers,Delhi Capitals,Chepauk,217,120,bat,Bowling,Sunrisers,97
+102,2023,Delhi Capitals,Punjab Kings,Chinnaswamy,126,183,field,Bowling,Punjab Kings,57
+103,2024,Rajasthan Royals,Chennai Super Kings,Narendra Modi Stadium,198,210,field,Batting,Chennai Super Kings,12
+104,2023,Kolkata Knight Riders,Delhi Capitals,Wankhede,210,219,field,Neutral,Delhi Capitals,9
+105,2024,Kolkata Knight Riders,Kolkata Knight Riders,Feroz Shah Kotla,162,157,bat,Bowling,Kolkata Knight Riders,5
+106,2023,Punjab Kings,Kolkata Knight Riders,Eden Gardens,158,163,bat,Bowling,Kolkata Knight Riders,5
+107,2021,Kolkata Knight Riders,Kolkata Knight Riders,Feroz Shah Kotla,209,200,bat,Bowling,Kolkata Knight Riders,9
+108,2021,Mumbai Indians,Rajasthan Royals,Chepauk,195,144,field,Bowling,Mumbai Indians,51
+109,2023,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,182,188,bat,Neutral,Delhi Capitals,6
+110,2024,Chennai Super Kings,Rajasthan Royals,Eden Gardens,156,208,bat,Neutral,Rajasthan Royals,52
+111,2022,Rajasthan Royals,Sunrisers,Wankhede,155,155,field,Neutral,Sunrisers,0
+112,2024,Kolkata Knight Riders,Rajasthan Royals,Chinnaswamy,164,122,bat,Neutral,Kolkata Knight Riders,42
+113,2020,Delhi Capitals,Royal Challengers,Chinnaswamy,152,216,bat,Batting,Royal Challengers,64
+114,2020,Punjab Kings,Chennai Super Kings,Eden Gardens,209,218,bat,Neutral,Chennai Super Kings,9
+115,2022,Mumbai Indians,Punjab Kings,Feroz Shah Kotla,213,215,field,Batting,Punjab Kings,2
+116,2022,Delhi Capitals,Kolkata Knight Riders,Wankhede,178,135,field,Bowling,Delhi Capitals,43
+117,2024,Kolkata Knight Riders,Mumbai Indians,Chepauk,134,143,bat,Batting,Mumbai Indians,9
+118,2023,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,161,213,bat,Batting,Mumbai Indians,52
+119,2023,Punjab Kings,Mumbai Indians,Chepauk,187,197,bat,Batting,Mumbai Indians,10
+120,2024,Rajasthan Royals,Sunrisers,Narendra Modi Stadium,147,155,field,Batting,Sunrisers,8
+121,2020,Delhi Capitals,Punjab Kings,Chepauk,189,197,field,Batting,Punjab Kings,8
+122,2024,Mumbai Indians,Kolkata Knight Riders,Chinnaswamy,216,163,bat,Bowling,Mumbai Indians,53
+123,2022,Rajasthan Royals,Chennai Super Kings,Feroz Shah Kotla,121,202,field,Batting,Chennai Super Kings,81
+124,2023,Chennai Super Kings,Punjab Kings,Feroz Shah Kotla,227,138,field,Neutral,Chennai Super Kings,89
+125,2021,Delhi Capitals,Mumbai Indians,Narendra Modi Stadium,144,120,bat,Neutral,Delhi Capitals,24
+126,2024,Punjab Kings,Sunrisers,Narendra Modi Stadium,158,145,bat,Bowling,Punjab Kings,13
+127,2022,Rajasthan Royals,Delhi Capitals,Wankhede,223,223,field,Bowling,Delhi Capitals,0
+128,2021,Mumbai Indians,Chennai Super Kings,Eden Gardens,177,205,bat,Batting,Chennai Super Kings,28
+129,2023,Kolkata Knight Riders,Rajasthan Royals,Narendra Modi Stadium,169,128,field,Neutral,Kolkata Knight Riders,41
+130,2023,Delhi Capitals,Rajasthan Royals,Feroz Shah Kotla,140,217,bat,Neutral,Rajasthan Royals,77
+131,2023,Delhi Capitals,Kolkata Knight Riders,Feroz Shah Kotla,196,226,bat,Neutral,Kolkata Knight Riders,30
+132,2020,Mumbai Indians,Chennai Super Kings,Chinnaswamy,152,122,field,Bowling,Mumbai Indians,30
+133,2021,Punjab Kings,Royal Challengers,Wankhede,150,191,field,Neutral,Royal Challengers,41
+134,2021,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,177,227,field,Bowling,Kolkata Knight Riders,50
+135,2020,Delhi Capitals,Kolkata Knight Riders,Narendra Modi Stadium,149,159,field,Neutral,Kolkata Knight Riders,10
+136,2023,Kolkata Knight Riders,Mumbai Indians,Narendra Modi Stadium,157,188,field,Bowling,Mumbai Indians,31
+137,2021,Rajasthan Royals,Chennai Super Kings,Eden Gardens,134,201,field,Bowling,Chennai Super Kings,67
+138,2022,Kolkata Knight Riders,Kolkata Knight Riders,Eden Gardens,131,204,field,Batting,Kolkata Knight Riders,73
+139,2022,Mumbai Indians,Delhi Capitals,Chepauk,205,171,field,Neutral,Mumbai Indians,34
+140,2023,Chennai Super Kings,Punjab Kings,Chinnaswamy,208,172,bat,Neutral,Chennai Super Kings,36
+141,2021,Rajasthan Royals,Sunrisers,Chepauk,131,165,bat,Bowling,Sunrisers,34
+142,2021,Punjab Kings,Chennai Super Kings,Eden Gardens,219,145,field,Bowling,Punjab Kings,74
+143,2023,Chennai Super Kings,Kolkata Knight Riders,Chinnaswamy,221,164,bat,Bowling,Chennai Super Kings,57
+144,2021,Rajasthan Royals,Delhi Capitals,Eden Gardens,218,121,field,Neutral,Rajasthan Royals,97
+145,2020,Punjab Kings,Chennai Super Kings,Narendra Modi Stadium,154,172,bat,Batting,Chennai Super Kings,18
+146,2024,Chennai Super Kings,Punjab Kings,Chinnaswamy,134,188,field,Bowling,Punjab Kings,54
+147,2022,Mumbai Indians,Kolkata Knight Riders,Wankhede,216,188,bat,Bowling,Mumbai Indians,28
+148,2024,Mumbai Indians,Kolkata Knight Riders,Chinnaswamy,202,160,bat,Batting,Mumbai Indians,42
+149,2022,Chennai Super Kings,Kolkata Knight Riders,Chepauk,162,190,bat,Batting,Kolkata Knight Riders,28
+150,2024,Mumbai Indians,Punjab Kings,Narendra Modi Stadium,172,173,bat,Bowling,Punjab Kings,1
+151,2022,Kolkata Knight Riders,Rajasthan Royals,Narendra Modi Stadium,173,203,field,Bowling,Rajasthan Royals,30
+152,2021,Rajasthan Royals,Chennai Super Kings,Chinnaswamy,157,222,bat,Neutral,Chennai Super Kings,65
+153,2024,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,168,147,field,Neutral,Punjab Kings,21
+154,2023,Sunrisers,Royal Challengers,Chepauk,198,144,field,Neutral,Sunrisers,54
+155,2023,Sunrisers,Royal Challengers,Chinnaswamy,150,175,bat,Bowling,Royal Challengers,25
+156,2021,Punjab Kings,Rajasthan Royals,Feroz Shah Kotla,177,138,bat,Batting,Punjab Kings,39
+157,2021,Delhi Capitals,Sunrisers,Eden Gardens,120,180,field,Batting,Sunrisers,60
+158,2024,Sunrisers,Royal Challengers,Eden Gardens,156,151,field,Batting,Sunrisers,5
+159,2024,Delhi Capitals,Sunrisers,Chepauk,187,218,field,Neutral,Sunrisers,31
+160,2023,Royal Challengers,Sunrisers,Feroz Shah Kotla,190,200,field,Neutral,Sunrisers,10
+161,2024,Punjab Kings,Chennai Super Kings,Narendra Modi Stadium,122,229,field,Bowling,Chennai Super Kings,107
+162,2020,Rajasthan Royals,Kolkata Knight Riders,Chinnaswamy,172,133,field,Neutral,Rajasthan Royals,39
+163,2024,Kolkata Knight Riders,Kolkata Knight Riders,Chinnaswamy,166,162,bat,Batting,Kolkata Knight Riders,4
+164,2020,Chennai Super Kings,Rajasthan Royals,Narendra Modi Stadium,220,147,field,Bowling,Chennai Super Kings,73
+165,2024,Royal Challengers,Rajasthan Royals,Wankhede,151,223,bat,Neutral,Rajasthan Royals,72
+166,2024,Rajasthan Royals,Punjab Kings,Narendra Modi Stadium,157,172,bat,Bowling,Punjab Kings,15
+167,2021,Royal Challengers,Mumbai Indians,Eden Gardens,133,179,bat,Neutral,Mumbai Indians,46
+168,2024,Royal Challengers,Delhi Capitals,Chepauk,120,143,field,Bowling,Delhi Capitals,23
+169,2020,Sunrisers,Kolkata Knight Riders,Feroz Shah Kotla,172,182,bat,Bowling,Kolkata Knight Riders,10
+170,2023,Chennai Super Kings,Delhi Capitals,Eden Gardens,140,140,field,Neutral,Delhi Capitals,0
+171,2024,Mumbai Indians,Sunrisers,Chinnaswamy,137,162,bat,Bowling,Sunrisers,25
+172,2024,Chennai Super Kings,Chennai Super Kings,Chepauk,144,193,field,Bowling,Chennai Super Kings,49
+173,2022,Kolkata Knight Riders,Kolkata Knight Riders,Eden Gardens,162,214,field,Batting,Kolkata Knight Riders,52
+174,2021,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,195,194,bat,Batting,Mumbai Indians,1
+175,2023,Chennai Super Kings,Delhi Capitals,Eden Gardens,193,190,field,Batting,Chennai Super Kings,3
+176,2021,Royal Challengers,Mumbai Indians,Chepauk,148,189,field,Neutral,Mumbai Indians,41
+177,2023,Kolkata Knight Riders,Kolkata Knight Riders,Narendra Modi Stadium,180,140,bat,Bowling,Kolkata Knight Riders,40
+178,2024,Sunrisers,Kolkata Knight Riders,Narendra Modi Stadium,157,151,bat,Bowling,Sunrisers,6
+179,2023,Rajasthan Royals,Punjab Kings,Chepauk,213,121,bat,Bowling,Rajasthan Royals,92
+180,2020,Rajasthan Royals,Chennai Super Kings,Narendra Modi Stadium,155,220,field,Neutral,Chennai Super Kings,65
+181,2022,Rajasthan Royals,Chennai Super Kings,Feroz Shah Kotla,212,223,bat,Bowling,Chennai Super Kings,11
+182,2023,Delhi Capitals,Kolkata Knight Riders,Chinnaswamy,200,181,bat,Neutral,Delhi Capitals,19
+183,2021,Mumbai Indians,Kolkata Knight Riders,Feroz Shah Kotla,201,162,bat,Bowling,Mumbai Indians,39
+184,2022,Delhi Capitals,Kolkata Knight Riders,Wankhede,215,171,bat,Batting,Delhi Capitals,44
+185,2023,Mumbai Indians,Rajasthan Royals,Wankhede,203,132,bat,Batting,Mumbai Indians,71
+186,2022,Royal Challengers,Kolkata Knight Riders,Feroz Shah Kotla,143,187,bat,Bowling,Kolkata Knight Riders,44
+187,2022,Rajasthan Royals,Rajasthan Royals,Eden Gardens,227,202,bat,Neutral,Rajasthan Royals,25
+188,2021,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,210,170,field,Neutral,Kolkata Knight Riders,40
+189,2022,Delhi Capitals,Delhi Capitals,Eden Gardens,202,164,bat,Batting,Delhi Capitals,38
+190,2024,Rajasthan Royals,Kolkata Knight Riders,Feroz Shah Kotla,159,128,bat,Batting,Rajasthan Royals,31
+191,2024,Royal Challengers,Rajasthan Royals,Chinnaswamy,221,173,field,Bowling,Royal Challengers,48
+192,2022,Chennai Super Kings,Royal Challengers,Eden Gardens,164,141,field,Bowling,Chennai Super Kings,23
+193,2023,Royal Challengers,Chennai Super Kings,Chepauk,197,217,bat,Neutral,Chennai Super Kings,20
+194,2020,Royal Challengers,Chennai Super Kings,Feroz Shah Kotla,211,139,field,Neutral,Royal Challengers,72
+195,2021,Chennai Super Kings,Kolkata Knight Riders,Wankhede,156,228,bat,Batting,Kolkata Knight Riders,72
+196,2021,Punjab Kings,Punjab Kings,Narendra Modi Stadium,159,185,bat,Neutral,Punjab Kings,26
+197,2022,Mumbai Indians,Mumbai Indians,Eden Gardens,121,211,field,Batting,Mumbai Indians,90
+198,2023,Chennai Super Kings,Punjab Kings,Wankhede,189,160,bat,Neutral,Chennai Super Kings,29
+199,2022,Mumbai Indians,Kolkata Knight Riders,Chepauk,188,170,bat,Neutral,Mumbai Indians,18
+200,2020,Delhi Capitals,Rajasthan Royals,Chepauk,170,157,bat,Neutral,Delhi Capitals,13
+201,2024,Rajasthan Royals,Punjab Kings,Chinnaswamy,121,212,field,Batting,Punjab Kings,91
+202,2023,Royal Challengers,Mumbai Indians,Chinnaswamy,203,144,field,Neutral,Royal Challengers,59
+203,2022,Chennai Super Kings,Delhi Capitals,Chepauk,128,122,field,Batting,Chennai Super Kings,6
+204,2020,Mumbai Indians,Punjab Kings,Chinnaswamy,158,143,bat,Bowling,Mumbai Indians,15
+205,2022,Sunrisers,Royal Challengers,Chinnaswamy,130,175,field,Bowling,Royal Challengers,45
+206,2024,Rajasthan Royals,Chennai Super Kings,Feroz Shah Kotla,177,225,bat,Batting,Chennai Super Kings,48
+207,2024,Royal Challengers,Mumbai Indians,Feroz Shah Kotla,182,157,field,Batting,Royal Challengers,25
+208,2021,Delhi Capitals,Delhi Capitals,Chepauk,221,210,bat,Bowling,Delhi Capitals,11
+209,2020,Mumbai Indians,Royal Challengers,Feroz Shah Kotla,167,152,field,Batting,Mumbai Indians,15
+210,2021,Delhi Capitals,Delhi Capitals,Feroz Shah Kotla,134,189,field,Neutral,Delhi Capitals,55
+211,2021,Royal Challengers,Delhi Capitals,Eden Gardens,129,226,bat,Bowling,Delhi Capitals,97
+212,2021,Punjab Kings,Chennai Super Kings,Feroz Shah Kotla,193,185,bat,Neutral,Punjab Kings,8
+213,2020,Chennai Super Kings,Royal Challengers,Feroz Shah Kotla,225,167,bat,Bowling,Chennai Super Kings,58
+214,2024,Mumbai Indians,Mumbai Indians,Feroz Shah Kotla,175,139,field,Batting,Mumbai Indians,36
+215,2021,Delhi Capitals,Punjab Kings,Feroz Shah Kotla,184,194,field,Bowling,Punjab Kings,10
+216,2020,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,179,198,bat,Batting,Kolkata Knight Riders,19
+217,2020,Punjab Kings,Royal Challengers,Chinnaswamy,128,164,field,Batting,Royal Challengers,36
+218,2024,Chennai Super Kings,Sunrisers,Narendra Modi Stadium,123,222,field,Bowling,Sunrisers,99
+219,2023,Chennai Super Kings,Mumbai Indians,Chepauk,134,121,bat,Neutral,Chennai Super Kings,13
+220,2022,Rajasthan Royals,Chennai Super Kings,Feroz Shah Kotla,139,138,field,Bowling,Rajasthan Royals,1
+221,2020,Chennai Super Kings,Punjab Kings,Chinnaswamy,176,122,field,Bowling,Chennai Super Kings,54
+222,2024,Punjab Kings,Punjab Kings,Feroz Shah Kotla,228,217,bat,Bowling,Punjab Kings,11
+223,2020,Sunrisers,Sunrisers,Feroz Shah Kotla,130,125,field,Batting,Sunrisers,5
+224,2022,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,137,215,bat,Bowling,Chennai Super Kings,78
+225,2023,Chennai Super Kings,Kolkata Knight Riders,Chepauk,221,197,field,Neutral,Chennai Super Kings,24
+226,2020,Delhi Capitals,Rajasthan Royals,Wankhede,217,154,bat,Batting,Delhi Capitals,63
+227,2022,Kolkata Knight Riders,Mumbai Indians,Feroz Shah Kotla,171,170,field,Batting,Kolkata Knight Riders,1
+228,2024,Sunrisers,Chennai Super Kings,Chinnaswamy,123,188,field,Neutral,Chennai Super Kings,65
+229,2020,Royal Challengers,Royal Challengers,Wankhede,130,221,field,Bowling,Royal Challengers,91
+230,2020,Mumbai Indians,Kolkata Knight Riders,Chinnaswamy,179,175,bat,Neutral,Mumbai Indians,4
+231,2021,Punjab Kings,Delhi Capitals,Chinnaswamy,133,150,field,Bowling,Delhi Capitals,17
+232,2022,Sunrisers,Punjab Kings,Eden Gardens,208,125,bat,Batting,Sunrisers,83
+233,2023,Chennai Super Kings,Royal Challengers,Chepauk,215,217,field,Neutral,Royal Challengers,2
+234,2022,Kolkata Knight Riders,Delhi Capitals,Chinnaswamy,212,133,bat,Bowling,Kolkata Knight Riders,79
+235,2021,Punjab Kings,Royal Challengers,Chepauk,138,135,field,Bowling,Punjab Kings,3
+236,2022,Sunrisers,Delhi Capitals,Eden Gardens,137,122,field,Neutral,Sunrisers,15
+237,2022,Punjab Kings,Delhi Capitals,Chepauk,152,168,bat,Neutral,Delhi Capitals,16
+238,2023,Punjab Kings,Chennai Super Kings,Eden Gardens,176,208,field,Bowling,Chennai Super Kings,32
+239,2024,Royal Challengers,Mumbai Indians,Feroz Shah Kotla,169,171,bat,Bowling,Mumbai Indians,2
+240,2020,Mumbai Indians,Royal Challengers,Chepauk,215,195,bat,Bowling,Mumbai Indians,20
+241,2023,Chennai Super Kings,Kolkata Knight Riders,Feroz Shah Kotla,146,144,field,Batting,Chennai Super Kings,2
+242,2021,Royal Challengers,Kolkata Knight Riders,Feroz Shah Kotla,200,184,field,Neutral,Royal Challengers,16
+243,2020,Royal Challengers,Royal Challengers,Wankhede,215,136,bat,Bowling,Royal Challengers,79
+244,2022,Delhi Capitals,Mumbai Indians,Wankhede,190,167,bat,Batting,Delhi Capitals,23
+245,2024,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,201,214,bat,Neutral,Kolkata Knight Riders,13
+246,2023,Rajasthan Royals,Punjab Kings,Eden Gardens,203,173,bat,Bowling,Rajasthan Royals,30
+247,2021,Kolkata Knight Riders,Mumbai Indians,Feroz Shah Kotla,187,186,bat,Neutral,Kolkata Knight Riders,1
+248,2024,Kolkata Knight Riders,Delhi Capitals,Eden Gardens,226,220,bat,Batting,Kolkata Knight Riders,6
+249,2021,Chennai Super Kings,Punjab Kings,Wankhede,212,224,field,Bowling,Punjab Kings,12
+250,2021,Delhi Capitals,Mumbai Indians,Chepauk,220,217,bat,Batting,Delhi Capitals,3
+251,2020,Punjab Kings,Sunrisers,Chepauk,208,223,bat,Batting,Sunrisers,15
+252,2024,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,228,218,field,Batting,Chennai Super Kings,10
+253,2023,Delhi Capitals,Royal Challengers,Narendra Modi Stadium,184,175,bat,Neutral,Delhi Capitals,9
+254,2024,Sunrisers,Punjab Kings,Chinnaswamy,177,194,field,Batting,Punjab Kings,17
+255,2020,Chennai Super Kings,Rajasthan Royals,Narendra Modi Stadium,195,224,field,Neutral,Rajasthan Royals,29
+256,2023,Rajasthan Royals,Chennai Super Kings,Chinnaswamy,162,224,bat,Neutral,Chennai Super Kings,62
+257,2021,Sunrisers,Chennai Super Kings,Narendra Modi Stadium,171,152,bat,Bowling,Sunrisers,19
+258,2022,Punjab Kings,Mumbai Indians,Chepauk,201,218,field,Batting,Mumbai Indians,17
+259,2020,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,168,170,field,Neutral,Rajasthan Royals,2
+260,2024,Mumbai Indians,Sunrisers,Narendra Modi Stadium,135,123,bat,Batting,Mumbai Indians,12
+261,2024,Royal Challengers,Mumbai Indians,Eden Gardens,195,184,bat,Bowling,Royal Challengers,11
+262,2023,Delhi Capitals,Mumbai Indians,Wankhede,133,202,bat,Bowling,Mumbai Indians,69
+263,2022,Kolkata Knight Riders,Royal Challengers,Wankhede,160,173,field,Batting,Royal Challengers,13
+264,2020,Punjab Kings,Mumbai Indians,Chepauk,150,201,field,Bowling,Mumbai Indians,51
+265,2023,Kolkata Knight Riders,Sunrisers,Eden Gardens,216,187,bat,Bowling,Kolkata Knight Riders,29
+266,2020,Chennai Super Kings,Sunrisers,Chepauk,122,161,bat,Bowling,Sunrisers,39
+267,2020,Chennai Super Kings,Delhi Capitals,Wankhede,174,220,bat,Bowling,Delhi Capitals,46
+268,2024,Punjab Kings,Mumbai Indians,Narendra Modi Stadium,209,169,bat,Neutral,Punjab Kings,40
+269,2022,Rajasthan Royals,Mumbai Indians,Narendra Modi Stadium,151,222,field,Bowling,Mumbai Indians,71
+270,2020,Royal Challengers,Chennai Super Kings,Wankhede,120,166,field,Neutral,Chennai Super Kings,46
+271,2022,Delhi Capitals,Chennai Super Kings,Chepauk,224,131,field,Batting,Delhi Capitals,93
+272,2023,Chennai Super Kings,Chennai Super Kings,Wankhede,144,221,bat,Neutral,Chennai Super Kings,77
+273,2022,Delhi Capitals,Kolkata Knight Riders,Eden Gardens,131,196,field,Neutral,Kolkata Knight Riders,65
+274,2023,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,174,122,bat,Batting,Kolkata Knight Riders,52
+275,2021,Punjab Kings,Royal Challengers,Chepauk,179,182,field,Batting,Royal Challengers,3
+276,2022,Mumbai Indians,Kolkata Knight Riders,Chinnaswamy,173,161,field,Batting,Mumbai Indians,12
+277,2022,Kolkata Knight Riders,Royal Challengers,Wankhede,124,197,field,Bowling,Royal Challengers,73
+278,2022,Punjab Kings,Rajasthan Royals,Wankhede,120,178,field,Bowling,Rajasthan Royals,58
+279,2021,Punjab Kings,Punjab Kings,Chepauk,192,178,bat,Bowling,Punjab Kings,14
+280,2023,Punjab Kings,Chennai Super Kings,Feroz Shah Kotla,136,227,field,Bowling,Chennai Super Kings,91
+281,2023,Punjab Kings,Chennai Super Kings,Chepauk,156,169,field,Batting,Chennai Super Kings,13
+282,2021,Mumbai Indians,Royal Challengers,Feroz Shah Kotla,178,155,bat,Batting,Mumbai Indians,23
+283,2020,Punjab Kings,Royal Challengers,Wankhede,132,192,field,Batting,Royal Challengers,60
+284,2024,Mumbai Indians,Royal Challengers,Feroz Shah Kotla,153,222,field,Batting,Royal Challengers,69
+285,2023,Sunrisers,Chennai Super Kings,Feroz Shah Kotla,219,128,field,Neutral,Sunrisers,91
+286,2022,Punjab Kings,Punjab Kings,Chinnaswamy,180,196,bat,Bowling,Punjab Kings,16
+287,2024,Rajasthan Royals,Royal Challengers,Narendra Modi Stadium,214,194,bat,Bowling,Rajasthan Royals,20
+288,2024,Kolkata Knight Riders,Sunrisers,Feroz Shah Kotla,156,165,field,Bowling,Sunrisers,9
+289,2023,Kolkata Knight Riders,Punjab Kings,Eden Gardens,225,121,bat,Bowling,Kolkata Knight Riders,104
+290,2020,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,164,205,bat,Batting,Rajasthan Royals,41
+291,2023,Kolkata Knight Riders,Royal Challengers,Wankhede,163,207,bat,Batting,Royal Challengers,44
+292,2020,Mumbai Indians,Punjab Kings,Narendra Modi Stadium,200,219,field,Bowling,Punjab Kings,19
+293,2020,Chennai Super Kings,Kolkata Knight Riders,Feroz Shah Kotla,202,133,field,Batting,Chennai Super Kings,69
+294,2022,Delhi Capitals,Mumbai Indians,Narendra Modi Stadium,217,185,field,Neutral,Delhi Capitals,32
+295,2020,Rajasthan Royals,Kolkata Knight Riders,Eden Gardens,207,197,bat,Neutral,Rajasthan Royals,10
+296,2021,Rajasthan Royals,Chennai Super Kings,Wankhede,168,146,field,Bowling,Rajasthan Royals,22
+297,2023,Kolkata Knight Riders,Royal Challengers,Narendra Modi Stadium,150,206,bat,Bowling,Royal Challengers,56
+298,2023,Sunrisers,Delhi Capitals,Chinnaswamy,200,163,bat,Neutral,Sunrisers,37
+299,2022,Mumbai Indians,Delhi Capitals,Eden Gardens,191,130,bat,Bowling,Mumbai Indians,61
+300,2024,Punjab Kings,Punjab Kings,Eden Gardens,127,180,bat,Neutral,Punjab Kings,53
+301,2020,Delhi Capitals,Sunrisers,Narendra Modi Stadium,159,137,bat,Neutral,Delhi Capitals,22
+302,2024,Kolkata Knight Riders,Mumbai Indians,Chinnaswamy,127,169,bat,Batting,Mumbai Indians,42
+303,2020,Kolkata Knight Riders,Royal Challengers,Narendra Modi Stadium,169,163,bat,Batting,Kolkata Knight Riders,6
+304,2022,Kolkata Knight Riders,Sunrisers,Narendra Modi Stadium,158,180,bat,Bowling,Sunrisers,22
+305,2022,Chennai Super Kings,Mumbai Indians,Chepauk,177,206,bat,Batting,Mumbai Indians,29
+306,2024,Mumbai Indians,Sunrisers,Narendra Modi Stadium,148,130,bat,Bowling,Mumbai Indians,18
+307,2021,Punjab Kings,Kolkata Knight Riders,Chinnaswamy,225,139,field,Neutral,Punjab Kings,86
+308,2023,Kolkata Knight Riders,Mumbai Indians,Chinnaswamy,136,189,field,Neutral,Mumbai Indians,53
+309,2021,Delhi Capitals,Rajasthan Royals,Chinnaswamy,156,139,field,Bowling,Delhi Capitals,17
+310,2023,Delhi Capitals,Chennai Super Kings,Chepauk,196,167,bat,Batting,Delhi Capitals,29
+311,2020,Chennai Super Kings,Delhi Capitals,Chinnaswamy,193,123,field,Batting,Chennai Super Kings,70
+312,2024,Rajasthan Royals,Chennai Super Kings,Chepauk,215,188,bat,Bowling,Rajasthan Royals,27
+313,2022,Rajasthan Royals,Chennai Super Kings,Wankhede,217,147,field,Bowling,Rajasthan Royals,70
+314,2021,Mumbai Indians,Delhi Capitals,Chepauk,139,126,bat,Bowling,Mumbai Indians,13
+315,2021,Punjab Kings,Delhi Capitals,Wankhede,194,190,bat,Neutral,Punjab Kings,4
+316,2024,Chennai Super Kings,Delhi Capitals,Narendra Modi Stadium,179,173,bat,Bowling,Chennai Super Kings,6
+317,2022,Punjab Kings,Delhi Capitals,Chinnaswamy,136,207,bat,Batting,Delhi Capitals,71
+318,2020,Mumbai Indians,Kolkata Knight Riders,Feroz Shah Kotla,159,130,bat,Bowling,Mumbai Indians,29
+319,2020,Kolkata Knight Riders,Kolkata Knight Riders,Chinnaswamy,153,134,bat,Batting,Kolkata Knight Riders,19
+320,2021,Rajasthan Royals,Sunrisers,Wankhede,141,212,field,Batting,Sunrisers,71
+321,2024,Punjab Kings,Chennai Super Kings,Narendra Modi Stadium,203,151,field,Bowling,Punjab Kings,52
+322,2022,Rajasthan Royals,Punjab Kings,Chinnaswamy,202,155,field,Bowling,Rajasthan Royals,47
+323,2022,Punjab Kings,Kolkata Knight Riders,Chepauk,126,173,field,Bowling,Kolkata Knight Riders,47
+324,2022,Mumbai Indians,Chennai Super Kings,Narendra Modi Stadium,162,216,field,Neutral,Chennai Super Kings,54
+325,2020,Punjab Kings,Punjab Kings,Narendra Modi Stadium,191,156,field,Bowling,Punjab Kings,35
+326,2020,Delhi Capitals,Punjab Kings,Chepauk,197,203,field,Neutral,Punjab Kings,6
+327,2024,Royal Challengers,Rajasthan Royals,Chinnaswamy,142,213,field,Batting,Rajasthan Royals,71
+328,2022,Sunrisers,Kolkata Knight Riders,Feroz Shah Kotla,188,223,field,Batting,Kolkata Knight Riders,35
+329,2020,Kolkata Knight Riders,Punjab Kings,Narendra Modi Stadium,147,139,field,Bowling,Kolkata Knight Riders,8
+330,2020,Delhi Capitals,Chennai Super Kings,Narendra Modi Stadium,215,177,bat,Batting,Delhi Capitals,38
+331,2020,Rajasthan Royals,Chennai Super Kings,Chinnaswamy,189,190,bat,Batting,Chennai Super Kings,1
+332,2020,Kolkata Knight Riders,Chennai Super Kings,Chinnaswamy,226,228,field,Batting,Chennai Super Kings,2
+333,2020,Delhi Capitals,Kolkata Knight Riders,Feroz Shah Kotla,207,172,field,Neutral,Delhi Capitals,35
+334,2023,Sunrisers,Royal Challengers,Chinnaswamy,134,159,bat,Batting,Royal Challengers,25
+335,2022,Royal Challengers,Royal Challengers,Wankhede,154,131,field,Neutral,Royal Challengers,23
+336,2022,Mumbai Indians,Delhi Capitals,Narendra Modi Stadium,198,124,field,Batting,Mumbai Indians,74
+337,2023,Kolkata Knight Riders,Royal Challengers,Eden Gardens,163,191,field,Neutral,Royal Challengers,28
+338,2022,Rajasthan Royals,Punjab Kings,Narendra Modi Stadium,180,196,field,Bowling,Punjab Kings,16
+339,2021,Delhi Capitals,Kolkata Knight Riders,Chinnaswamy,180,153,field,Neutral,Delhi Capitals,27
+340,2021,Kolkata Knight Riders,Punjab Kings,Chepauk,188,199,bat,Batting,Punjab Kings,11
+341,2024,Rajasthan Royals,Royal Challengers,Eden Gardens,120,228,field,Batting,Royal Challengers,108
+342,2023,Sunrisers,Royal Challengers,Chinnaswamy,173,222,bat,Batting,Royal Challengers,49
+343,2021,Royal Challengers,Rajasthan Royals,Chinnaswamy,192,167,bat,Neutral,Royal Challengers,25
+344,2020,Punjab Kings,Sunrisers,Narendra Modi Stadium,182,150,field,Bowling,Punjab Kings,32
+345,2023,Rajasthan Royals,Chennai Super Kings,Eden Gardens,132,140,field,Bowling,Chennai Super Kings,8
+346,2024,Kolkata Knight Riders,Kolkata Knight Riders,Chinnaswamy,217,153,bat,Neutral,Kolkata Knight Riders,64
+347,2020,Punjab Kings,Sunrisers,Chepauk,227,222,bat,Bowling,Punjab Kings,5
+348,2022,Punjab Kings,Chennai Super Kings,Narendra Modi Stadium,142,149,field,Batting,Chennai Super Kings,7
+349,2020,Kolkata Knight Riders,Punjab Kings,Narendra Modi Stadium,148,141,bat,Batting,Kolkata Knight Riders,7
+350,2024,Mumbai Indians,Chennai Super Kings,Chepauk,173,186,field,Neutral,Chennai Super Kings,13
+351,2024,Punjab Kings,Mumbai Indians,Chepauk,165,177,bat,Neutral,Mumbai Indians,12
+352,2023,Sunrisers,Chennai Super Kings,Narendra Modi Stadium,200,220,field,Neutral,Chennai Super Kings,20
+353,2021,Rajasthan Royals,Delhi Capitals,Narendra Modi Stadium,129,154,bat,Bowling,Delhi Capitals,25
+354,2020,Delhi Capitals,Sunrisers,Narendra Modi Stadium,183,217,field,Neutral,Sunrisers,34
+355,2022,Punjab Kings,Kolkata Knight Riders,Wankhede,130,215,field,Batting,Kolkata Knight Riders,85
+356,2024,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,139,162,field,Bowling,Kolkata Knight Riders,23
+357,2020,Chennai Super Kings,Delhi Capitals,Wankhede,129,149,bat,Batting,Delhi Capitals,20
+358,2021,Kolkata Knight Riders,Mumbai Indians,Wankhede,209,152,field,Neutral,Kolkata Knight Riders,57
+359,2022,Chennai Super Kings,Punjab Kings,Wankhede,184,177,bat,Neutral,Chennai Super Kings,7
+360,2024,Kolkata Knight Riders,Delhi Capitals,Eden Gardens,180,165,field,Neutral,Kolkata Knight Riders,15
+361,2021,Rajasthan Royals,Sunrisers,Eden Gardens,123,185,bat,Batting,Sunrisers,62
+362,2023,Punjab Kings,Kolkata Knight Riders,Chinnaswamy,159,150,bat,Bowling,Punjab Kings,9
+363,2022,Kolkata Knight Riders,Mumbai Indians,Chinnaswamy,195,225,bat,Neutral,Mumbai Indians,30
+364,2022,Mumbai Indians,Delhi Capitals,Feroz Shah Kotla,171,141,bat,Batting,Mumbai Indians,30
+365,2022,Rajasthan Royals,Mumbai Indians,Chinnaswamy,207,191,field,Neutral,Rajasthan Royals,16
+366,2022,Rajasthan Royals,Punjab Kings,Narendra Modi Stadium,155,183,field,Batting,Punjab Kings,28
+367,2024,Rajasthan Royals,Sunrisers,Feroz Shah Kotla,158,136,bat,Bowling,Rajasthan Royals,22
+368,2024,Mumbai Indians,Rajasthan Royals,Eden Gardens,201,227,field,Neutral,Rajasthan Royals,26
+369,2022,Sunrisers,Sunrisers,Chepauk,205,188,field,Neutral,Sunrisers,17
+370,2023,Chennai Super Kings,Rajasthan Royals,Wankhede,203,126,bat,Neutral,Chennai Super Kings,77
+371,2021,Delhi Capitals,Delhi Capitals,Eden Gardens,212,157,field,Neutral,Delhi Capitals,55
+372,2020,Sunrisers,Rajasthan Royals,Chepauk,157,169,field,Bowling,Rajasthan Royals,12
+373,2024,Sunrisers,Delhi Capitals,Narendra Modi Stadium,202,124,field,Bowling,Sunrisers,78
+374,2021,Chennai Super Kings,Royal Challengers,Narendra Modi Stadium,212,179,bat,Batting,Chennai Super Kings,33
+375,2024,Rajasthan Royals,Sunrisers,Chepauk,145,227,bat,Batting,Sunrisers,82
+376,2023,Delhi Capitals,Rajasthan Royals,Wankhede,201,157,field,Neutral,Delhi Capitals,44
+377,2020,Sunrisers,Rajasthan Royals,Chepauk,152,123,field,Neutral,Sunrisers,29
+378,2021,Sunrisers,Delhi Capitals,Chinnaswamy,130,228,bat,Neutral,Delhi Capitals,98
+379,2020,Sunrisers,Mumbai Indians,Wankhede,159,150,bat,Bowling,Sunrisers,9
+380,2021,Rajasthan Royals,Chennai Super Kings,Feroz Shah Kotla,167,221,field,Bowling,Chennai Super Kings,54
+381,2024,Kolkata Knight Riders,Punjab Kings,Wankhede,226,120,field,Bowling,Kolkata Knight Riders,106
+382,2020,Delhi Capitals,Punjab Kings,Wankhede,135,150,field,Neutral,Punjab Kings,15
+383,2021,Rajasthan Royals,Rajasthan Royals,Chepauk,195,137,field,Bowling,Rajasthan Royals,58
+384,2020,Delhi Capitals,Mumbai Indians,Chinnaswamy,121,151,field,Bowling,Mumbai Indians,30
+385,2022,Royal Challengers,Mumbai Indians,Chepauk,179,149,field,Neutral,Royal Challengers,30
+386,2024,Rajasthan Royals,Royal Challengers,Narendra Modi Stadium,158,182,field,Batting,Royal Challengers,24
+387,2020,Punjab Kings,Delhi Capitals,Chepauk,189,218,bat,Batting,Delhi Capitals,29
+388,2022,Delhi Capitals,Delhi Capitals,Wankhede,196,140,bat,Bowling,Delhi Capitals,56
+389,2024,Punjab Kings,Rajasthan Royals,Wankhede,176,173,field,Bowling,Punjab Kings,3
+390,2022,Kolkata Knight Riders,Rajasthan Royals,Narendra Modi Stadium,181,192,field,Neutral,Rajasthan Royals,11
+391,2021,Mumbai Indians,Chennai Super Kings,Eden Gardens,175,127,bat,Batting,Mumbai Indians,48
+392,2024,Chennai Super Kings,Royal Challengers,Eden Gardens,130,135,bat,Neutral,Royal Challengers,5
+393,2024,Chennai Super Kings,Rajasthan Royals,Eden Gardens,213,217,field,Bowling,Rajasthan Royals,4
+394,2023,Chennai Super Kings,Mumbai Indians,Feroz Shah Kotla,143,122,field,Bowling,Chennai Super Kings,21
+395,2021,Mumbai Indians,Delhi Capitals,Feroz Shah Kotla,227,174,field,Neutral,Mumbai Indians,53
+396,2023,Kolkata Knight Riders,Kolkata Knight Riders,Narendra Modi Stadium,121,158,field,Bowling,Kolkata Knight Riders,37
+397,2024,Chennai Super Kings,Sunrisers,Wankhede,167,199,bat,Batting,Sunrisers,32
+398,2020,Mumbai Indians,Rajasthan Royals,Narendra Modi Stadium,180,152,bat,Neutral,Mumbai Indians,28
+399,2020,Mumbai Indians,Royal Challengers,Eden Gardens,145,166,bat,Neutral,Royal Challengers,21
+400,2020,Delhi Capitals,Kolkata Knight Riders,Wankhede,179,131,bat,Batting,Delhi Capitals,48
+401,2020,Rajasthan Royals,Kolkata Knight Riders,Feroz Shah Kotla,129,223,bat,Batting,Kolkata Knight Riders,94
+402,2020,Rajasthan Royals,Kolkata Knight Riders,Chepauk,201,169,field,Bowling,Rajasthan Royals,32
+403,2023,Punjab Kings,Punjab Kings,Feroz Shah Kotla,181,183,field,Batting,Punjab Kings,2
+404,2022,Mumbai Indians,Chennai Super Kings,Narendra Modi Stadium,195,225,bat,Neutral,Chennai Super Kings,30
+405,2020,Rajasthan Royals,Punjab Kings,Feroz Shah Kotla,210,175,field,Batting,Rajasthan Royals,35
+406,2021,Rajasthan Royals,Royal Challengers,Wankhede,154,157,field,Neutral,Royal Challengers,3
+407,2023,Royal Challengers,Rajasthan Royals,Chepauk,187,160,bat,Batting,Royal Challengers,27
+408,2024,Mumbai Indians,Chennai Super Kings,Eden Gardens,165,214,field,Bowling,Chennai Super Kings,49
+409,2024,Rajasthan Royals,Royal Challengers,Chinnaswamy,220,144,field,Neutral,Rajasthan Royals,76
+410,2020,Chennai Super Kings,Kolkata Knight Riders,Wankhede,184,129,bat,Neutral,Chennai Super Kings,55
+411,2020,Chennai Super Kings,Punjab Kings,Chepauk,180,176,field,Batting,Chennai Super Kings,4
+412,2023,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,213,223,bat,Neutral,Rajasthan Royals,10
+413,2020,Royal Challengers,Kolkata Knight Riders,Chepauk,136,207,bat,Neutral,Kolkata Knight Riders,71
+414,2021,Punjab Kings,Chennai Super Kings,Feroz Shah Kotla,197,126,bat,Batting,Punjab Kings,71
+415,2020,Rajasthan Royals,Royal Challengers,Eden Gardens,146,149,field,Bowling,Royal Challengers,3
+416,2021,Rajasthan Royals,Royal Challengers,Chepauk,130,211,field,Bowling,Royal Challengers,81
+417,2020,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,173,157,field,Batting,Delhi Capitals,16
+418,2024,Sunrisers,Chennai Super Kings,Chinnaswamy,216,161,field,Neutral,Sunrisers,55
+419,2020,Rajasthan Royals,Rajasthan Royals,Narendra Modi Stadium,144,216,field,Bowling,Rajasthan Royals,72
+420,2022,Royal Challengers,Mumbai Indians,Narendra Modi Stadium,188,206,field,Batting,Mumbai Indians,18
+421,2020,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,224,216,field,Bowling,Mumbai Indians,8
+422,2022,Chennai Super Kings,Rajasthan Royals,Feroz Shah Kotla,154,146,bat,Neutral,Chennai Super Kings,8
+423,2020,Delhi Capitals,Sunrisers,Eden Gardens,167,226,field,Neutral,Sunrisers,59
+424,2024,Mumbai Indians,Delhi Capitals,Wankhede,161,195,bat,Neutral,Delhi Capitals,34
+425,2022,Delhi Capitals,Chennai Super Kings,Chepauk,179,209,bat,Neutral,Chennai Super Kings,30
+426,2023,Chennai Super Kings,Delhi Capitals,Chepauk,174,202,field,Bowling,Delhi Capitals,28
+427,2020,Chennai Super Kings,Kolkata Knight Riders,Wankhede,184,143,bat,Bowling,Chennai Super Kings,41
+428,2023,Punjab Kings,Punjab Kings,Wankhede,125,204,field,Neutral,Punjab Kings,79
+429,2021,Delhi Capitals,Punjab Kings,Wankhede,154,130,bat,Neutral,Delhi Capitals,24
+430,2023,Mumbai Indians,Delhi Capitals,Eden Gardens,150,171,bat,Bowling,Delhi Capitals,21
+431,2023,Rajasthan Royals,Mumbai Indians,Chinnaswamy,129,175,bat,Bowling,Mumbai Indians,46
+432,2023,Sunrisers,Mumbai Indians,Chinnaswamy,169,153,field,Batting,Sunrisers,16
+433,2024,Punjab Kings,Delhi Capitals,Feroz Shah Kotla,228,151,bat,Batting,Punjab Kings,77
+434,2022,Royal Challengers,Chennai Super Kings,Eden Gardens,145,165,bat,Batting,Chennai Super Kings,20
+435,2024,Rajasthan Royals,Royal Challengers,Wankhede,221,165,bat,Batting,Rajasthan Royals,56
+436,2021,Kolkata Knight Riders,Royal Challengers,Eden Gardens,137,141,field,Neutral,Royal Challengers,4
+437,2020,Mumbai Indians,Mumbai Indians,Feroz Shah Kotla,128,159,bat,Batting,Mumbai Indians,31
+438,2023,Sunrisers,Kolkata Knight Riders,Feroz Shah Kotla,164,222,bat,Batting,Kolkata Knight Riders,58
+439,2020,Sunrisers,Delhi Capitals,Chepauk,147,196,bat,Batting,Delhi Capitals,49
+440,2024,Mumbai Indians,Punjab Kings,Chinnaswamy,168,139,bat,Batting,Mumbai Indians,29
+441,2023,Chennai Super Kings,Chennai Super Kings,Chepauk,182,213,bat,Batting,Chennai Super Kings,31
+442,2024,Rajasthan Royals,Kolkata Knight Riders,Narendra Modi Stadium,171,180,bat,Neutral,Kolkata Knight Riders,9
+443,2022,Royal Challengers,Kolkata Knight Riders,Chepauk,181,152,field,Bowling,Royal Challengers,29
+444,2024,Rajasthan Royals,Punjab Kings,Eden Gardens,185,125,field,Neutral,Rajasthan Royals,60
+445,2024,Punjab Kings,Delhi Capitals,Narendra Modi Stadium,146,227,bat,Bowling,Delhi Capitals,81
+446,2020,Mumbai Indians,Delhi Capitals,Chepauk,160,205,bat,Bowling,Delhi Capitals,45
+447,2023,Mumbai Indians,Rajasthan Royals,Feroz Shah Kotla,174,226,bat,Batting,Rajasthan Royals,52
+448,2022,Sunrisers,Rajasthan Royals,Eden Gardens,139,207,bat,Neutral,Rajasthan Royals,68
+449,2021,Sunrisers,Punjab Kings,Feroz Shah Kotla,153,149,field,Neutral,Sunrisers,4
+450,2022,Chennai Super Kings,Mumbai Indians,Eden Gardens,150,209,bat,Bowling,Mumbai Indians,59
+451,2021,Rajasthan Royals,Sunrisers,Chepauk,169,179,bat,Bowling,Sunrisers,10
+452,2022,Punjab Kings,Mumbai Indians,Feroz Shah Kotla,214,121,bat,Bowling,Punjab Kings,93
+453,2024,Delhi Capitals,Kolkata Knight Riders,Feroz Shah Kotla,133,194,field,Batting,Kolkata Knight Riders,61
+454,2024,Punjab Kings,Rajasthan Royals,Chinnaswamy,158,158,field,Batting,Rajasthan Royals,0
+455,2024,Royal Challengers,Kolkata Knight Riders,Wankhede,208,145,field,Batting,Royal Challengers,63
+456,2021,Delhi Capitals,Royal Challengers,Eden Gardens,201,210,bat,Bowling,Royal Challengers,9
+457,2020,Kolkata Knight Riders,Chennai Super Kings,Feroz Shah Kotla,214,142,field,Bowling,Kolkata Knight Riders,72
+458,2021,Kolkata Knight Riders,Mumbai Indians,Feroz Shah Kotla,128,185,field,Neutral,Mumbai Indians,57
+459,2023,Chennai Super Kings,Rajasthan Royals,Narendra Modi Stadium,211,174,bat,Neutral,Chennai Super Kings,37
+460,2022,Mumbai Indians,Royal Challengers,Chepauk,184,161,bat,Bowling,Mumbai Indians,23
+461,2022,Kolkata Knight Riders,Rajasthan Royals,Feroz Shah Kotla,194,143,bat,Bowling,Kolkata Knight Riders,51
+462,2024,Punjab Kings,Rajasthan Royals,Chinnaswamy,218,159,bat,Neutral,Punjab Kings,59
+463,2021,Kolkata Knight Riders,Mumbai Indians,Wankhede,134,138,bat,Bowling,Mumbai Indians,4
+464,2023,Sunrisers,Punjab Kings,Chepauk,214,216,field,Bowling,Punjab Kings,2
+465,2022,Punjab Kings,Delhi Capitals,Wankhede,142,176,bat,Bowling,Delhi Capitals,34
+466,2023,Sunrisers,Royal Challengers,Narendra Modi Stadium,212,139,field,Batting,Sunrisers,73
+467,2023,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,150,173,bat,Batting,Kolkata Knight Riders,23
+468,2021,Punjab Kings,Royal Challengers,Wankhede,157,138,bat,Neutral,Punjab Kings,19
+469,2022,Sunrisers,Sunrisers,Chepauk,125,129,field,Neutral,Sunrisers,4
+470,2024,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,175,181,field,Neutral,Kolkata Knight Riders,6
+471,2023,Kolkata Knight Riders,Mumbai Indians,Wankhede,210,203,field,Batting,Kolkata Knight Riders,7
+472,2022,Royal Challengers,Royal Challengers,Eden Gardens,213,189,field,Neutral,Royal Challengers,24
+473,2020,Sunrisers,Sunrisers,Wankhede,197,126,bat,Batting,Sunrisers,71
+474,2023,Mumbai Indians,Rajasthan Royals,Feroz Shah Kotla,176,181,bat,Bowling,Rajasthan Royals,5
+475,2021,Kolkata Knight Riders,Sunrisers,Narendra Modi Stadium,213,175,bat,Neutral,Kolkata Knight Riders,38
+476,2020,Royal Challengers,Chennai Super Kings,Eden Gardens,138,173,bat,Neutral,Chennai Super Kings,35
+477,2020,Chennai Super Kings,Punjab Kings,Eden Gardens,161,206,field,Neutral,Punjab Kings,45
+478,2024,Sunrisers,Chennai Super Kings,Eden Gardens,133,184,field,Batting,Chennai Super Kings,51
+479,2024,Rajasthan Royals,Sunrisers,Wankhede,219,206,bat,Batting,Rajasthan Royals,13
+480,2021,Delhi Capitals,Chennai Super Kings,Narendra Modi Stadium,142,168,field,Neutral,Chennai Super Kings,26
+481,2022,Mumbai Indians,Rajasthan Royals,Chinnaswamy,165,198,field,Bowling,Rajasthan Royals,33
+482,2022,Royal Challengers,Sunrisers,Chepauk,193,202,field,Batting,Sunrisers,9
+483,2021,Chennai Super Kings,Chennai Super Kings,Chepauk,151,222,bat,Neutral,Chennai Super Kings,71
+484,2022,Royal Challengers,Royal Challengers,Wankhede,185,148,bat,Bowling,Royal Challengers,37
+485,2023,Kolkata Knight Riders,Royal Challengers,Narendra Modi Stadium,135,215,bat,Bowling,Royal Challengers,80
+486,2021,Sunrisers,Mumbai Indians,Narendra Modi Stadium,165,135,bat,Bowling,Sunrisers,30
+487,2024,Punjab Kings,Mumbai Indians,Feroz Shah Kotla,130,137,bat,Batting,Mumbai Indians,7
+488,2024,Delhi Capitals,Delhi Capitals,Chepauk,153,177,field,Bowling,Delhi Capitals,24
+489,2024,Mumbai Indians,Royal Challengers,Wankhede,181,141,bat,Neutral,Mumbai Indians,40
+490,2023,Royal Challengers,Punjab Kings,Wankhede,224,153,bat,Neutral,Royal Challengers,71
+491,2020,Punjab Kings,Kolkata Knight Riders,Feroz Shah Kotla,123,229,bat,Bowling,Kolkata Knight Riders,106
+492,2024,Royal Challengers,Delhi Capitals,Feroz Shah Kotla,184,207,bat,Neutral,Delhi Capitals,23
+493,2020,Chennai Super Kings,Rajasthan Royals,Wankhede,204,136,field,Bowling,Chennai Super Kings,68
+494,2020,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,146,179,bat,Bowling,Mumbai Indians,33
+495,2023,Chennai Super Kings,Rajasthan Royals,Eden Gardens,144,143,field,Batting,Chennai Super Kings,1
+496,2020,Kolkata Knight Riders,Mumbai Indians,Wankhede,226,124,field,Batting,Kolkata Knight Riders,102
+497,2024,Mumbai Indians,Punjab Kings,Narendra Modi Stadium,183,134,field,Bowling,Mumbai Indians,49
+498,2024,Royal Challengers,Chennai Super Kings,Narendra Modi Stadium,187,143,bat,Batting,Royal Challengers,44
+499,2021,Chennai Super Kings,Punjab Kings,Chepauk,214,177,bat,Batting,Chennai Super Kings,37

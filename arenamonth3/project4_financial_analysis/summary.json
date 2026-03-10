@@ -1,0 +1,21 @@
+{
+  "project": "Financial Market Analysis",
+  "stocks_analyzed": 7,
+  "trading_days": 522,
+  "best_performer": "BAJAJ",
+  "best_return_pct": 397.36,
+  "worst_performer": "INFOSYS",
+  "worst_return_pct": 9.95,
+  "optimal_sharpe_ratio": 3.069,
+  "optimal_portfolio_return_pct": 43.46,
+  "optimal_portfolio_volatility_pct": 14.16,
+  "annual_returns": {
+    "RELIANCE": 94.83,
+    "TCS": 95.4,
+    "HDFC": 69.57,
+    "INFOSYS": 9.95,
+    "WIPRO": 70.39,
+    "BAJAJ": 397.36,
+    "ITC": 16.81
+  }
+}
